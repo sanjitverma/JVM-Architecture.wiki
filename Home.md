@@ -17,5 +17,6 @@ Here we have different blocks representing different components in JVM.
 2. Method Area
 3. Java Stack
 4. Heap
-5  Native Method Stack
-
+5. Native Method Stack
+6. Execution Engine
+7. Native Method Interface
