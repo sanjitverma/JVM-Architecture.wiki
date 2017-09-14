@@ -22,7 +22,8 @@ Here we have different blocks representing different components in JVM.
 7. Native Method Interface
 Native Method Example:
 
-Main.java
+
+`Main.java
 public class Main {
     public native int intMethod(int i);
     public static void main(String[] args) {
@@ -41,6 +42,7 @@ JNIEXPORT jint JNICALL Java_Main_intMethod(
   return i * i;
 }
 
+
 Compile and run:
 
 javac Main.java
@@ -51,3 +53,8 @@ java -Djava.library.path=. Main
 Output:
 
 4
+`
+
+
+
+
