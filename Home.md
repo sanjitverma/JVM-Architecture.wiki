@@ -23,38 +23,36 @@ Here we have different blocks representing different components in JVM.
 Native Method Example:
 
 
-`Main.java
-public class Main {
-    public native int intMethod(int i);
-    public static void main(String[] args) {
-        System.loadLibrary("Main");
-        System.out.println(new Main().intMethod(2));
-    }
-}
+`Main.java`
+`public class Main {`
+`    public native int intMethod(int i);`
+`    public static void main(String[] args) {`
+`       System.loadLibrary("Main");`
+`        System.out.println(new Main().intMethod(2));`
+`    }`
+`}`
 
 
-Main.c:
-#include <jni.h>
-#include "Main.h"
+`Main.c:`
+`#include <jni.h>`
+`#include "Main.h"`
 
-JNIEXPORT jint JNICALL Java_Main_intMethod(
-    JNIEnv *env, jobject obj, jint i) {
-  return i * i;
-}
+`JNIEXPORT jint JNICALL Java_Main_intMethod(`
+`    JNIEnv *env, jobject obj, jint i) {`
+` return i * i;`
+`}`
 
 
-Compile and run:
+`Compile and run:`
 
-javac Main.java
-javah -jni Main
-gcc -shared -fpic -o libMain.so -I${JAVA_HOME}/include \
-  -I${JAVA_HOME}/include/linux Main.c
-java -Djava.library.path=. Main
-Output:
+`javac Main.java`
+`javah -jni Main`
+`gcc -shared -fpic -o libMain.so -I${JAVA_HOME}/include \`
+`  -I${JAVA_HOME}/include/linux Main.c`
+`java -Djava.library.path=. Main`
+`Output:`
 
-4
-`
-
+`4`
 
 
 
