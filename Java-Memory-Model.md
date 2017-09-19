@@ -1,0 +1,3 @@
+PermGen: The permanent generation consists mostly of class declarations loaded and stored into PermGen. This includes the name and fields of the class, methods with the method bytecode, constant pool information, object arrays and type arrays associated with a class and Just In Time compiler optimizations.
+
+For solving perm-gen issue for different scenario, refer to https://plumbr.eu/outofmemoryerror/permgen-space
