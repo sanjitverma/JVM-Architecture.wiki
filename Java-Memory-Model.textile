@@ -86,14 +86,16 @@ Constant pool:
 
 
 The constant pool contains the following types:
-((*((*((*((*Integer*))*))*))*)) A 4 byte int constant
-((*((*((*((*Long*))*))*))*)) An 8 byte long constant
-((*((*((*((*Float*))*))*))*)) A 4 byte float constant
-((*((*((*((*Double*))*))*))*)) A 8 byte double constant
-((*((*((*((*String*))*))*))*)) A String constant that points at another Utf8 entry in the constant pool which contains the actual bytes
-((*((*((*((*Utf8*))*))*))*)) A stream of bytes representing a Utf8 encoded sequence of characters
-((*((*((*((*Class*))*))*))*)) A Class constant that points at another Utf8 entry in the constant pool which contains the fully qualified class name in the internal JVM format (this is used by the dynamic linking process)
-((*((*((*((*NameAndType*))*))*))*)) A colon separated pair of values each pointing at other entries in the constant pool. The first value (before the colon) points at a Utf8 string entry that is the method or field name. The second value points at a Utf8 entry that represents the type, in the case of a field this is the fully qualified class name, in the case of a method this is a list of fully qualified class names one per parameter.
+**Integer** A 4 byte int constant
+**Long** An 8 byte long constant
+**Float** A 4 byte float constant
+**Double** A 8 byte double constant
+**String** A String constant that points at another Utf8 entry in the constant pool which contains the actual bytes
+**Utf8** A stream of bytes representing a Utf8 encoded sequence of characters
+**Class** A Class constant that points at another Utf8 entry in the constant pool which contains the fully qualified class name in the internal JVM format (this is used by the dynamic linking process)
+**NameAndType** A colon separated pair of values each pointing at other entries in the constant pool. The first value (before the colon) points at a Utf8 string entry that is the method or field name. The second value points at a Utf8 entry that represents the type, in the case of a field this is the fully qualified class name, in the case of a method this is a list of fully qualified class names one per parameter.
 Fieldref,
 Methodref,
-((*((*((*((*InterfaceMethodref*))*))*))*)) A dot separated pair of values each pointing at other entries in the constant pool. The first value (before the dot) points at a Class entry. The second value points at a NameAndType entry.
+**InterfaceMethodref** A dot separated pair of values each pointing at other entries in the constant pool. The first value (before the dot) points at a Class entry. The second value points at a NameAndType entry.
+
+**Exception Table in detail:**
