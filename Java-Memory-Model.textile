@@ -103,3 +103,9 @@ Methodref,
 **InterfaceMethodref** A dot separated pair of values each pointing at other entries in the constant pool. The first value (before the dot) points at a Class entry. The second value points at a NameAndType entry.
 
 **Exception Table in detail:**
+Exception table consists of 4 data points:
+
+1)Start point
+2)End point
+3)Offset for the handler code
+4)An entry for the exception class in constant-pool 
